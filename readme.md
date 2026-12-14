@@ -12,3 +12,6 @@
 
 На основе расширения [yaxunit](https://github.com/bia-technologies/yaxunit) проведено юнит‑тестирование.  
 В расширении см. модуль «ПервыйТест».
+
+-
+DT см. на странице https://github.com/Keyn1/SimpleDemo/releases
