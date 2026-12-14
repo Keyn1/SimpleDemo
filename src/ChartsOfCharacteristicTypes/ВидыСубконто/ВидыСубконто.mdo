@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a1aa5a9-3d45-4929-8ff7-01054fa51195">
+  <producedTypes>
+    <objectType typeId="75d279a0-20ad-493e-8e95-11845664bf78" valueTypeId="06e9a7d5-aece-4d3e-8c4f-e1a93134c24f"/>
+    <refType typeId="232c6573-67c8-4a77-8675-d16f225337ee" valueTypeId="353da242-3785-453f-8e02-c5da895b3c0d"/>
+    <selectionType typeId="931e2afa-5dae-4b7a-afba-7e251cd9b20c" valueTypeId="32170219-658f-48c1-adca-3f2a9150c1d4"/>
+    <listType typeId="e20d5772-13a9-4d2c-9e65-604769976c5c" valueTypeId="801e17ae-4adc-45a3-a407-c06937398ee8"/>
+    <managerType typeId="df1c8c28-782e-408e-8a1a-d3e062122f20" valueTypeId="89935c81-a749-426b-9633-0058a2683ab6"/>
+    <containerType typeId="7f3f9858-0d18-43a5-8c42-5c61790aa959" valueTypeId="320126a1-fec2-4edd-85c1-516e0feb475c"/>
+  </producedTypes>
+  <name>ВидыСубконто</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды субконто</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <characteristicExtValues>Catalog.Субконто</characteristicExtValues>
+  <type>
+    <types>CatalogRef.Номенклатура</types>
+    <types>CatalogRef.Субконто</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Склады</types>
+    <types>DocumentRef.ПриходнаяНакладная</types>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="665d07c3-0875-43d0-98b5-2686cab8d370">
+      <name>Номенклатура</name>
+      <description>Номенклатура</description>
+      <code>000000001</code>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+    </items>
+    <items id="ac02ea6b-3679-4e54-bac7-5a06743fede1">
+      <name>Контрагенты</name>
+      <description>Контрагенты</description>
+      <code>000000002</code>
+      <type>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+    </items>
+    <items id="f4b29158-10eb-4c41-9e01-1da13b6bfb2a">
+      <name>Склады</name>
+      <description>Склады</description>
+      <code>000000003</code>
+      <type>
+        <types>CatalogRef.Склады</types>
+      </type>
+    </items>
+    <items id="1d479371-accc-454c-9ef7-362a3bdb301e">
+      <name>Партии</name>
+      <description>Партии</description>
+      <code>000000004</code>
+      <type>
+        <types>DocumentRef.ПриходнаяНакладная</types>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

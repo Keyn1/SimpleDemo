@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccountingRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a303bd2-4616-4dc4-855b-ba50f64070d3">
+  <producedTypes>
+    <selectionType typeId="3a4ad1a5-b112-4b06-82c2-9d885ae8fc43" valueTypeId="1dfe45c6-98ed-42e8-ac6f-30efdda42439"/>
+    <listType typeId="f30d8747-9c3f-4941-bd1d-c0666a5583be" valueTypeId="d2ec95ba-c771-4f32-b7c8-4cab6e290f62"/>
+    <managerType typeId="3895c8c4-ac1c-42af-8940-9c15d11c3bb6" valueTypeId="cb7b90a9-37ee-4e32-a039-4e17838cea82"/>
+    <recordSetType typeId="0295b3e8-821f-4cfa-8f8c-af82fcc8f37c" valueTypeId="3c536842-9baa-4e1f-aeca-8bf219d7008d"/>
+    <recordKeyType typeId="3ef478fe-cf5d-45bd-884c-bd75b2ff96a2" valueTypeId="ec0c97f5-660f-42d9-b72f-ef2c956d7daf"/>
+    <recordType typeId="afce9218-1e27-4697-b6d2-f694de46c1a4" valueTypeId="fd64417d-e46e-4567-8129-bae94847bfd3"/>
+    <extDimensionsType typeId="28e1971a-b295-4fc3-b5a4-ba21e8fb9be8" valueTypeId="0e410163-b979-49bb-abf9-07e16dc411c8"/>
+  </producedTypes>
+  <name>Хозрасчетный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистр Бухгалтерии</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <chartOfAccounts>ChartOfAccounts.Управленческий</chartOfAccounts>
+  <correspondence>true</correspondence>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="82bd1308-8cc5-4428-a6de-0713acd56444">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <accountingFlag>ChartOfAccounts.Управленческий.AccountingFlag.Количественный</accountingFlag>
+  </resources>
+  <resources uuid="bd9c0868-d1e5-4828-96be-54a8efc3474f">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <balance>true</balance>
+  </resources>
+</mdclass:AccountingRegister>

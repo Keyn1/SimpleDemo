@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8d956f1a-c118-4ce3-acd2-8a4362840080">
+  <name>SimpleDemo</name>
+  <synonym>
+    <key>ru</key>
+    <value>Simple demo</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="93f44be9-9b00-4134-bce9-2356557995f0"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="9b9c49b7-0325-45a3-9096-119e1cd11d1f"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="2e242c83-85f7-4672-b76f-f1b487e2a44b"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="e0076109-2632-41ef-be8d-bfc3dc4c2c14"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="f0c6fb45-ea36-4c49-b6a7-c3ce029a5873"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="20cfc573-044c-4102-8d76-24b8cc1f933e"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="7d2cd049-ea7d-4320-92e9-31c9ced0d61e"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="a5027c4b-1707-4be0-a763-828676b93c22">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Продажи</subsystems>
+  <subsystems>Subsystem.Склады</subsystems>
+  <subsystems>Subsystem.Бухгалтерия</subsystems>
+  <commonModules>CommonModule.ОбщийОстатки</commonModules>
+  <commonModules>CommonModule.ДП_ТЗ</commonModules>
+  <commandGroups>CommandGroup.ПланыСчетов</commandGroups>
+  <commandGroups>CommandGroup.Документы</commandGroups>
+  <commandGroups>CommandGroup.ПланыВидовХарактеристик</commandGroups>
+  <commandGroups>CommandGroup.Регистры</commandGroups>
+  <commandGroups>CommandGroup.Справочники</commandGroups>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.Подразделения</catalogs>
+  <catalogs>Catalog.Субконто</catalogs>
+  <catalogs>Catalog.Валюты</catalogs>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.РасходнаяНакладная</documents>
+  <documents>Document.Перемещение</documents>
+  <documents>Document.ЗаказПокупателя</documents>
+  <documents>Document.Операция</documents>
+  <reports>Report.ОстаткиТоваров</reports>
+  <reports>Report.ПродажиБУ</reports>
+  <reports>Report.Продажи</reports>
+  <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыСубконто</chartsOfCharacteristicTypes>
+  <chartsOfAccounts>ChartOfAccounts.Управленческий</chartsOfAccounts>
+  <accountingRegisters>AccountingRegister.Хозрасчетный</accountingRegisters>
+</mdclass:Configuration>

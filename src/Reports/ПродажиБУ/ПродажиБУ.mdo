@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6d9735c-79ca-4dec-9abc-2a29167966af">
+  <producedTypes>
+    <objectType typeId="b55544bb-0c18-4165-b336-e2234b5b5898" valueTypeId="d586c6c1-de65-4ff8-a979-519b9f62f4b5"/>
+    <managerType typeId="bea3cc34-27e5-4a42-9550-42c7bbf935c4" valueTypeId="49391e7f-f7f3-44f9-8e07-4057e95fe244"/>
+  </producedTypes>
+  <name>ПродажиБУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи БУ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ПродажиБУ.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="9af0473b-57f9-4ed7-9734-2558aa859c1c">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3b9f01a-bf91-4f1f-9640-36e0c42fb790">
+  <name>ДП_ТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>ДП ТЗ</value>
+  </synonym>
+  <comment>работа с таблицей значений</comment>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

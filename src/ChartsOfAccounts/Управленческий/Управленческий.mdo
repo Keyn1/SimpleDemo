@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfAccounts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0d52733-b741-47de-b35f-84aca29b138b">
+  <producedTypes>
+    <objectType typeId="658b1b6e-7c15-4c48-828d-eddf85008a40" valueTypeId="b0675466-cef0-4828-856b-d120c04848c0"/>
+    <refType typeId="5bcc3be1-7376-4688-a665-acb0641d3898" valueTypeId="ea9dccd0-f1ab-41c8-be31-65b464b046df"/>
+    <selectionType typeId="297419c4-bbd1-4c76-a397-55c52f9dac15" valueTypeId="1076cc82-5737-4a4a-aecf-6b295dfbb368"/>
+    <listType typeId="528314ba-dc42-47a9-9f27-d2ff7ce5f949" valueTypeId="1fd97eeb-722c-4542-8420-7265ede8d63b"/>
+    <managerType typeId="f3842352-c624-4b71-80f3-9194328d62b3" valueTypeId="921841ef-162c-4e76-8041-77279e18fcc4"/>
+    <extDimensionTypes typeId="859c6098-b3f0-4bf7-ba27-b903153dd824" valueTypeId="7ecbc96f-72a7-4796-9213-f76495cab367"/>
+    <extDimensionTypesRow typeId="90c681c0-ea60-4f78-ae69-5e46e9fd5514" valueTypeId="b410ef21-39dc-40f8-a1fb-26eb8a5bedf3"/>
+  </producedTypes>
+  <name>Управленческий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управленческий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfAccounts.Управленческий.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfAccounts.Управленческий.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>План счетов Управленческий</value>
+  </listPresentation>
+  <extDimensionTypes>ChartOfCharacteristicTypes.ВидыСубконто</extDimensionTypes>
+  <maxExtDimensionCount>3</maxExtDimensionCount>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <predefined>
+    <items id="78ad2feb-e78a-4ce1-9131-1d2989cceddf">
+      <name>Активы</name>
+      <description>Активы</description>
+      <code>01       </code>
+      <order>01</order>
+      <childItems id="a1d256ff-28b4-4ea4-8546-66121d9321dc">
+        <name>Касса</name>
+        <description>Касса</description>
+        <code>01.01    </code>
+        <order>01.01</order>
+      </childItems>
+      <childItems id="35e6a922-f859-49b6-94df-d54f7defc348">
+        <name>Товары</name>
+        <description>Товары</description>
+        <code>01.02    </code>
+        <order>01.02</order>
+        <accountingFlags>ChartOfAccounts.Управленческий.AccountingFlag.Количественный</accountingFlags>
+        <extDimensionTypes>
+          <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Склады</characteristicType>
+        </extDimensionTypes>
+        <extDimensionTypes>
+          <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура</characteristicType>
+        </extDimensionTypes>
+        <extDimensionTypes>
+          <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Партии</characteristicType>
+        </extDimensionTypes>
+      </childItems>
+      <childItems id="5b601e82-6e2f-4f64-aea9-6866a7c3c529">
+        <name>ТоварыВПути</name>
+        <description>Товары в пути</description>
+        <code>01.03    </code>
+        <order>01.03</order>
+      </childItems>
+      <childItems id="c7fedada-54c7-4209-8fce-ac17e619f26d">
+        <name>Покупатели</name>
+        <description>Покупатели</description>
+        <code>01.04    </code>
+        <accountType>ActivePassive</accountType>
+        <order>01.04</order>
+        <extDimensionTypes>
+          <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты</characteristicType>
+        </extDimensionTypes>
+      </childItems>
+      <childItems id="f96b80c7-b25a-4e8e-8b72-e31c727d9b4b">
+        <name>ОсновноеПроизводство</name>
+        <description>Основное производство</description>
+        <code>01.05    </code>
+        <order>01.05</order>
+      </childItems>
+      <childItems id="faa2cb31-5e95-4984-9aa8-24ffbd11e7ac">
+        <name>ОбщехозяйственныеЗатраты</name>
+        <description>Общехозяйственные затраты</description>
+        <code>01.06    </code>
+        <order>01.06</order>
+      </childItems>
+      <childItems id="51dfc778-1c22-4065-a97a-59564706bb2c">
+        <name>КредитыИЗаймыВыданные</name>
+        <description>Кредиты и займы выданные</description>
+        <code>01.07    </code>
+        <order>01.07</order>
+      </childItems>
+      <childItems id="65723371-b902-4d87-9dd5-5c7a9e80ae23">
+        <name>Материалы</name>
+        <description>Материалы</description>
+        <code>01.08    </code>
+        <order>01.08</order>
+      </childItems>
+    </items>
+    <items id="aed807cc-2303-4674-83d3-11b99d0d4f21">
+      <name>Обязательства</name>
+      <description>Обязательства</description>
+      <code>02       </code>
+      <accountType>Passive</accountType>
+      <order>02</order>
+      <childItems id="f1b12a25-42fc-41f9-9de9-4faed0919346">
+        <name>Сотрудники</name>
+        <description>Сотрудники</description>
+        <code>02.01    </code>
+        <accountType>ActivePassive</accountType>
+        <order>02.01</order>
+      </childItems>
+      <childItems id="8530935b-ce42-4512-abba-63a81b25f80c">
+        <name>Поставщики</name>
+        <description>Поставщики</description>
+        <code>02.02    </code>
+        <accountType>ActivePassive</accountType>
+        <order>02.02</order>
+        <extDimensionTypes>
+          <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты</characteristicType>
+        </extDimensionTypes>
+      </childItems>
+      <childItems id="06026d49-1f1c-4c07-99e4-b1dc7c7f5345">
+        <name>КредитыИЗаймыПолученные</name>
+        <description>Кредиты и займы полученны</description>
+        <code>02.03    </code>
+        <accountType>Passive</accountType>
+        <order>02.03</order>
+      </childItems>
+      <childItems id="b1891d0c-52e8-48b1-8705-24d2ef077d71">
+        <name>Налоги</name>
+        <description>Налоги</description>
+        <code>02.04    </code>
+        <accountType>Passive</accountType>
+        <order>02.04</order>
+      </childItems>
+    </items>
+    <items id="342ef1cc-c03a-417d-8028-61f8276cb4d3">
+      <name>ПрибылиУбытки</name>
+      <description>Прибыли убытки</description>
+      <code>03       </code>
+      <accountType>ActivePassive</accountType>
+      <order>03</order>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура</characteristicType>
+        <turnover>true</turnover>
+      </extDimensionTypes>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <orderLength>5</orderLength>
+  <accountingFlags uuid="39a18ed1-f993-42a8-91a8-0f8498d2e664">
+    <name>Количественный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количественный</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </accountingFlags>
+</mdclass:ChartOfAccounts>

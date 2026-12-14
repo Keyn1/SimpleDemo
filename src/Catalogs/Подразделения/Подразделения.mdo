@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0b412343-fb94-4988-9c73-59562bbbbb76">
+  <producedTypes>
+    <objectType typeId="573af504-4721-4468-9cc8-bc7fc0f55528" valueTypeId="dcdcffa2-2d8b-4709-95ed-c1cefe44622e"/>
+    <refType typeId="85c181f8-bdc5-42f8-87d1-ce3d06f53695" valueTypeId="ea888d3f-ee92-48aa-b022-cea0aeff151c"/>
+    <selectionType typeId="94724e15-9e09-44f5-8b8a-1e040a58729b" valueTypeId="57c4dfb2-6e6e-4445-b25f-397ba2554b22"/>
+    <listType typeId="ab9d038f-ed15-4809-85b2-c063eb9e7235" valueTypeId="a44265b6-202c-4028-8f56-e5a3fe3e61e2"/>
+    <managerType typeId="a27e6ef6-a6eb-4640-8c49-b21b4cea8043" valueTypeId="7c4f4a4a-cf5c-48a7-a60d-44e698974f1f"/>
+  </producedTypes>
+  <name>Подразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
