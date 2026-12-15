@@ -39,9 +39,11 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Бухгалтерия</subsystems>
   <subsystems>Subsystem.Продажи</subsystems>
   <subsystems>Subsystem.Склады</subsystems>
-  <subsystems>Subsystem.Бухгалтерия</subsystems>
+  <subsystems>Subsystem.Администрирование</subsystems>
+  <commonTemplates>CommonTemplate.МакетТЗ</commonTemplates>
   <commonModules>CommonModule.ОбщийОстатки</commonModules>
   <commonModules>CommonModule.ДП_ТЗ</commonModules>
   <commandGroups>CommandGroup.ПланыСчетов</commandGroups>
@@ -64,6 +66,7 @@
   <reports>Report.ОстаткиТоваров</reports>
   <reports>Report.ПродажиБУ</reports>
   <reports>Report.Продажи</reports>
+  <dataProcessors>DataProcessor.ПримерВыводаТаблицыЗначений</dataProcessors>
   <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыСубконто</chartsOfCharacteristicTypes>

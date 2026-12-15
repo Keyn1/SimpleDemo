@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="98adf2ea-fccc-4431-93b4-0a265d82b78e">
+  <producedTypes>
+    <objectType typeId="61ac5a34-2abb-4310-98dd-295f2ffec808" valueTypeId="c8473732-7bf5-4724-a512-a7c2264cb1fa"/>
+    <managerType typeId="0f865878-9e52-4c6b-9e70-b27e4f5615e4" valueTypeId="50f26efa-d164-4a83-b89f-3c2ca672e58f"/>
+  </producedTypes>
+  <name>ПримерВыводаТаблицыЗначений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пример вывода таблицы значений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПримерВыводаТаблицыЗначений.Form.Форма</defaultForm>
+  <forms uuid="d329e1c5-a28b-4736-b4c4-5774c78c4fc2">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

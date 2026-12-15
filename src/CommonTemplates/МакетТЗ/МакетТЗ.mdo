@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7408a096-677c-42eb-9762-ec771eaf6ba6">
+  <name>МакетТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Макет ТЗ</value>
+  </synonym>
+  <comment>Макет для произвольной таблицы значений</comment>
+</mdclass:CommonTemplate>
